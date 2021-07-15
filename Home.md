@@ -62,7 +62,9 @@ interface Product {
     val stock: Int
     val numberOfDisks: Int
     val releaseDate: Int
+    ...
 }
+
 class CD : Product {
     ...
 }
