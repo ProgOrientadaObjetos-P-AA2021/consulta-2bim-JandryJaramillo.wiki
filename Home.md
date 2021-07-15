@@ -2,7 +2,7 @@ Welcome to the consulta-2bim-JandryJaramillo wiki!
 
 Conceptos y ejemplos de el uso de **Interfaces en Java**.-
 
-**Una interfaz **es similar a una clase abstracta, en la que puede especificar uno o más métodos que no tienen cuerpo. Esos métodos deben ser implementados por una clase para que se definan sus acciones, es decir, en una interfaz se especifica qué se debe hacer, pero no cómo hacerlo. Una vez que se define una interfaz, cualquier cantidad de clases puede implementarla. Además, una clase puede implementar cualquier cantidad de interfaces.
+**Una interfaz** es similar a una clase abstracta, en la que puede especificar uno o más métodos que no tienen cuerpo. Esos métodos deben ser implementados por una clase para que se definan sus acciones, es decir, en una interfaz se especifica qué se debe hacer, pero no cómo hacerlo. Una vez que se define una interfaz, cualquier cantidad de clases puede implementarla. Además, una clase puede implementar cualquier cantidad de interfaces.
 
 Java proporciona dos palabras reservadas para trabajar con interfaces: **interface e implements**.
 **Ejemplo:**
