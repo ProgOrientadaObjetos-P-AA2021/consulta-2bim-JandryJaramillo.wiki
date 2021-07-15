@@ -98,9 +98,9 @@ Y ahora nuestra clase DVD implementará las dos interfaces:
       ...
     }
 
-    **class DVD : Product, AgeAware {**
-      **...**
-    **}**
+    class DVD : Product, AgeAware {
+      ...
+    }
 
 La ventaja de esta solución es que ahora podemos tener código AgeAware, y todas las clases que implementen esta interfaz podrían hacer uso de esta interfaz si es que lo necesitan y si no pues utilizar solo la interfaz Product.
 
