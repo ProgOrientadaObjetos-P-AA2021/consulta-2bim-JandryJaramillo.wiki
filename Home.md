@@ -57,65 +57,50 @@ Por lo tanto, cuando creemos interfaces que definan comportamientos, es importan
     
 interfaz Product con varios métodos y un calse CD que hereda de esta...
 
-interface Nave {
-    public void moverPosicion (int x, int y);
-    public void disparar();
-    .....
-}
-
-
-interface Product {
-    val name: String
-    val stock: Int
-    val numberOfDisks: Int
-    val releaseDate: Int
+    interface Product {
+      val name: String
+      val stock: Int
+      val numberOfDisks: Int
+      val releaseDate: Int
         ....
     }
 
-interface Product {
-    val name: String
-    val stock: Int
-    val numberOfDisks: Int
-    val releaseDate: Int
-    ...
-}
-
-class CD : Product {
-    ...
-}
+    class CD : Product {
+      ...
+    }
 
 Se supone que debo implementar todos los métodos en la clase CD pero decido añadir un método más que puede que pueda implementarlo en varias clases ...
 
 Lo más directo sería simplemente añadir la nueva propiedad a la interfaz:
 
-interface Product {
-    ...
-    val recommendedAge: Int
-}
+    interface Product {
+      ...
+      val recommendedAge: Int
+    }
 
 Si en algún caso un CD no ocupa la edad recomendada pues nos lanzara una excepción, entonces le ponemos directamente que nos da error...
 
-class CD : Product {
-    ...
-    override val recommendedAge: Int
-        get() = throw UnsupportedOperationException()
-}
+    class CD : Product {
+      ...
+      override val recommendedAge: Int
+          get() = throw UnsupportedOperationException()
+    }
 
 La alternativa es segregar las interfaces, y que cada clase utilice las que necesite. Tendríamos por tanto una interfaz nueva:
 
-interface AgeAware {
-    val recommendedAge: Int
-}
+    interface AgeAware {
+      val recommendedAge: Int
+    }
 
 Y ahora nuestra clase DVD implementará las dos interfaces:
 
-class CD : Product {
-    ...
-}
+    class CD : Product {
+      ...
+    }
 
-**class DVD : Product, AgeAware {**
-    **...**
-**}**
+    **class DVD : Product, AgeAware {**
+      **...**
+    **}**
 
 La ventaja de esta solución es que ahora podemos tener código AgeAware, y todas las clases que implementen esta interfaz podrían hacer uso de esta interfaz si es que lo necesitan y si no pues utilizar solo la interfaz Product.
 
