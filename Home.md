@@ -57,6 +57,13 @@ Por lo tanto, cuando creemos interfaces que definan comportamientos, es importan
     
 interfaz Product con varios métodos y un calse CD que hereda de esta...
 
+interface Nave {
+    public void moverPosicion (int x, int y);
+    public void disparar();
+    .....
+}
+
+
 interface Product {
     val name: String
     val stock: Int
