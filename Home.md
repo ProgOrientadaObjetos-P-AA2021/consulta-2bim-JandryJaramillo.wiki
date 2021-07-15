@@ -62,6 +62,14 @@ interface Product {
     val stock: Int
     val numberOfDisks: Int
     val releaseDate: Int
+        ....
+    }
+
+interface Product {
+    val name: String
+    val stock: Int
+    val numberOfDisks: Int
+    val releaseDate: Int
     ...
 }
 
