@@ -35,7 +35,7 @@ Java proporciona dos palabras reservadas para trabajar con interfaces: **interfa
         ...
     }
 
-En conlusión una interfaz en java es como una super clase abstracta de la cual varias clases pueden heredar sus métodos y modificarlos según el criterio del programa y a la vez la clase la puede implementar cualquier cantidad de veces. 
+En conlusión una interfaz en java es como una super clase abstracta de la cual varias clases pueden heredar sus métodos y modificarlos según el criterio del programa y a la vez la clase la puede implementar cualquier cantidad de veces, pero se deben implementar todos sus métodos obligatoriamente. 
 
 **Bibliografía:**
 
