@@ -2,7 +2,7 @@ Welcome to the consulta-2bim-JandryJaramillo wiki!
 
 Conceptos y ejemplos de el uso de **Interfaces en Java**.-
 
-Una interfaz es similar a una clase abstracta, en la que puede especificar uno o más métodos que no tienen cuerpo. Esos métodos deben ser implementados por una clase para que se definan sus acciones, es decir, en una interfaz se especifica qué se debe hacer, pero no cómo hacerlo. Una vez que se define una interfaz, cualquier cantidad de clases puede implementarla. Además, una clase puede implementar cualquier cantidad de interfaces.
+**Una interfaz **es similar a una clase abstracta, en la que puede especificar uno o más métodos que no tienen cuerpo. Esos métodos deben ser implementados por una clase para que se definan sus acciones, es decir, en una interfaz se especifica qué se debe hacer, pero no cómo hacerlo. Una vez que se define una interfaz, cualquier cantidad de clases puede implementarla. Además, una clase puede implementar cualquier cantidad de interfaces.
 
 Java proporciona dos palabras reservadas para trabajar con interfaces: **interface e implements**.
 **Ejemplo:**
@@ -45,7 +45,7 @@ Walton, Alex. “Interfaces En Java Con Ejemplos.” Java Desde Cero, 7 May 2020
 
 Conceptos y ejemplos de la implementación del principio de **Interface segregation**.-
 
-El Principio de Segregación de Interfaces, Interface Segregation Principle o ISP, es el cuarto de los principios SOLID de la programación orientada a objetos, este nos dice que:
+**El Principio de Segregación de Interfaces**, Interface Segregation Principle o ISP, es el cuarto de los principios SOLID de la programación orientada a objetos, este nos dice que:
 
 **Los objetos no deberían verse forzados a depender de interfaces que no utilizan.**
 
