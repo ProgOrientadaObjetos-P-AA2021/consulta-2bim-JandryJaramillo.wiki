@@ -7,7 +7,7 @@ Conceptos y ejemplos de el uso de **Interfaces en Java**.-
 Java proporciona dos palabras reservadas para trabajar con interfaces: **interface e implements**.
 **Ejemplo:**
 
-interface NombreInterfaz {
+    interface NombreInterfaz {
         ....
     }
 
